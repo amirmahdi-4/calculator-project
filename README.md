@@ -1,2 +1,0 @@
-# calculator-project
-c++ program 
